@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory
+        android:title="Edit Profile"
+        android:layout="@layout/preference_category_header">
+        <Preference
+            android:key="edit_first_name"
+            android:title="Change First Name"
+            android:summary="Update your first name"
+            android:layout="@layout/preference_card" />
+
+        <Preference
+            android:key="edit_last_name"
+            android:title="Change Last Name"
+            android:summary="Update your last name"
+            android:layout="@layout/preference_card" />
+
+        <Preference
+            android:key="edit_avatar"
+            android:title="Change Avatar"
+            android:summary="Update your avatar"
+            android:layout="@layout/preference_card" />
+
+    </PreferenceCategory>
+
+    <!-- SECTION: Account Actions -->
+    <PreferenceCategory
+        android:title="Account Actions"
+        android:layout="@layout/preference_category_header">
+
+        <!-- Logout -->
+        <Preference
+            android:key="logout"
+            android:title="Logout"
+            android:summary="Sign out of your account"
+            android:layout="@layout/preference_card" />
+
+    </PreferenceCategory>
+</androidx.preference.PreferenceScreen>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Card style for individual Preference items -->
+    <style name="CardPreferenceStyle" parent="Preference">
+        <item name="android:layout">@layout/preference_card</item>
+    </style>
+
+    <!-- Application theme using MaterialComponents -->
+    <style name="AppTheme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand color -->
+        <item name="colorPrimary">#6200EE</item>
+        <item name="colorPrimaryVariant">#3700B3</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+
+        <!-- Secondary brand color -->
+        <item name="colorSecondary">#03DAC5</item>
+        <item name="colorSecondaryVariant">#018786</item>
+        <item name="colorOnSecondary">#000000</item>
+
+        <!-- Text and background defaults -->
+        <item name="android:textColorPrimary">#000000</item>
+        <item name="android:windowBackground">#FFFFFF</item>
+
+        <!-- Apply card layout to all Preferences -->
+        <item name="preferenceStyle">@style/CardPreferenceStyle</item>
+    </style>
+</resources>
